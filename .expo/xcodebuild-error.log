@@ -1,0 +1,3 @@
+--- xcodebuild: WARNING: Using the first of multiple matching destinations:
+{ platform:iOS Simulator, id:4D32A205-614A-4FE6-A147-86DEFBA62282, OS:18.2, name:IPhone 12 }
+{ platform:iOS Simulator, id:4D32A205-614A-4FE6-A147-86DEFBA62282, OS:18.2, name:IPhone 12 }
